@@ -1,0 +1,15 @@
+def solution(A, B):
+    A.sort()
+    B.sort(reverse=True)
+
+    result = 0
+
+    for a, b in zip(A, B):
+        result += a * b
+
+    return result
+
+
+print(solution([1, 2], [3, 4]))
+
+# 그리디 탐색으로 풀어보기

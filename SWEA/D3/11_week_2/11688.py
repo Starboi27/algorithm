@@ -8,16 +8,16 @@ for tc in range(1, t + 1):
     a = 1
     b = 1
 
-    direction_data = list(map(str, input().strip()))
+    path = input().strip()
 
-    solve = []
+    node = []
 
-    for direction in direction_data:
-        if direction == "L":
+    for i in path:
+        if i == "L":
             b = a + b
         else:
             a = a + b
 
-    print(f"#{tc} {a} {b}")
+    print(node, a, b)
 
-# 분자 분모로 접근해서 풀어보센
+# 복습해도 어렵네
