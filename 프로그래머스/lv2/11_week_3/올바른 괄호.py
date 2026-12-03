@@ -1,16 +1,20 @@
 def solution(s):
     stack = []
-    for v in s:
-        if v == "(":
-            stack.append(v)
-        elif v == ")":
-            if not stack:
-                return False
+
+    for val in s:
+        if not stack and val == ")":
+            return False
+        if val == "(":
+            stack.append(val)
+        elif val == ")":
             stack.pop()
 
-    return len(stack) == 0
+    if not stack:
+        return True
+
+    return False
 
 
-print(solution("()()"))
+print(solution(")()("))
 
 # 복습 필요 stack을 이용해서 풀어보기

@@ -1,15 +1,15 @@
 def solution(s):
-    word = list(s)
-    for i in range(len(word)):
-        for j in range(i, len(word) - 1):
-            if word[i] < word[j + 1]:
-                word[i], word[j + 1] = word[j + 1], word[i]
+    words = list(s)
 
-    return "".join(word)
+    for i in range(len(words)):
+        for j in range(i, len(words) - 1):
+            if words[i] < words[j + 1]:
+                words[i], words[j + 1] = words[j + 1], words[i]
+
+    return "".join(words)
 
 
 print(solution("Zbcdefg"))
-
 # a > b == true임 이걸 몰랐음
-# 2 번째 for문 시작을 비교한 문자 뒤부터 시작
+# i번 부터 시작을 이해해보기
 # 복습
