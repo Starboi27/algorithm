@@ -1,12 +1,11 @@
 def solution(number):
     cnt = 0
-
     for idx in range(len(number)):
         for jdx in range(idx + 1, len(number)):
             for kdx in range(jdx + 1, len(number)):
-                val = number[idx] + number[jdx] + number[kdx]
+                num = number[idx] + number[jdx] + number[kdx]
 
-                if val == 0:
+                if num == 0:
                     cnt += 1
 
     return cnt

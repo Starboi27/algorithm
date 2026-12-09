@@ -1,32 +1,37 @@
 def solution(s):
-    binary = list(s)
-    number = 0
-    cnt_binary = 0
+    binary_arr = list(s)
+    new_binary_arr = ""
+    new_arr = []
+
     cnt_repeat = 0
+    cnt_binary = 0
 
     while 1:
         cnt_repeat += 1
-        while binary:
-            val = binary.pop()
-            if val == "1":
-                number += 1
+        for idx in range(len(binary_arr)):
+            if binary_arr[idx] == "1":
+                new_arr.append("1")
             else:
                 cnt_binary += 1
 
-        num = ""
-        while number >= 1:
-            num += str(number % 2)
+        number = len(new_arr)
+        b = ""
+        while number:
+            b += str(number % 2)
             number //= 2
 
-        binary = list(num[::-1])
+        binary_arr = b[::-1]
+        new_arr = []
 
-        if len(binary) == 1:
+        if len(binary_arr) == 1:
             break
 
     return [cnt_repeat, cnt_binary]
 
 
 print(solution("110010101001"))
+print(solution("01110"))
+print(solution("1111111"))
 
 # [이진 변환 반복하기 - 복습]
 

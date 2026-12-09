@@ -1,11 +1,15 @@
 def solution(t, p):
+    number_arr = t
+    number = int(p)
     cnt = 0
-    for i in range(len(t)):
-        num = t[i : len(p) + i]
-        if len(num) != len(p):
+
+    for idx in range(len(t)):
+        b = number_arr[idx : idx + len(p)]
+        if len(b) < len(p):
             break
-        if int(p) >= int(num):
+        elif int(b) <= number:
             cnt += 1
+
     return cnt
 
 
