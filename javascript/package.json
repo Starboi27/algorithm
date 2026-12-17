@@ -1,0 +1,11 @@
+{
+  "name": "algorithm-practice",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "solve": "node"
+  }
+}
