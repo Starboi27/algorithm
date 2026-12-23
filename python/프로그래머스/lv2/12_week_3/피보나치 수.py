@@ -1,7 +1,7 @@
 def solution(n):
     nums = [0, 1]
 
-    for idx in range(n - 1):
+    for idx in range(n):
         nums.append(nums[idx] + nums[idx + 1])
 
     return nums[n] % 1234567
